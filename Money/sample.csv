@@ -1,0 +1,9 @@
+event_id,user,order_id,charge_id,type,inr
+e1,demo,A,c1,charge,500.00
+e1,demo,A,c1,charge,500.00
+e2,demo,A,c1,confirm,500.00
+e3,demo,B,c2,charge,333.33
+e4,demo,B,c3,charge,333.33
+e5,demo,B,c2,confirm,333.33
+e6,demo,B,c3,confirm,333.33
+e7,demo,C,c4,charge,120.50
